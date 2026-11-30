@@ -236,11 +236,12 @@ F, Nov. 20: WP/WF deadline
 
 ### Week 13
 
-**Cinematic Worlds**
+**The Definition of Film**
 
 M, Nov. 23
 
-- Holly Willis, "[Virtual Reality and the Networked Self](pdf/willis-vr.pdf)"
+- Xan Brooks, "[‘I think of those I left behind in prison’: Iran’s Jafar Panahi on life as a banned film-maker](https://www.theguardian.com/film/2025/may/20/prison-iran-film-maker-jafar-panahi-hunger-strike-banned)" (_The Guardian_, May 20, 2025)
+- "[Iranian film-maker Jafar Panahi given new prison sentence](https://www.theguardian.com/film/2026/oct/28/iran-film-maker-jafar-panahi-new-prison-sentence-assets-seized)" (_The Guardian_, Oct. 28, 2026)
 
 W, Nov. 25: No class, Thanksgiving Break
 
