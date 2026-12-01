@@ -217,18 +217,20 @@ T, Nov 10:
 
 Sequence Analysis (Ariana)
 
-Films: [Color Motifs in _Black Narcissus_](https://www.criterionchannel.com/color-motifs-in-black-narcissus) (Kristin Thompson, 2018); [_Rose Hobart_](https://www.filmpreservation.org/preserved-films/screening-room/rose-hobart-1936) (Joseph Cornell, 1936); [_Blue_](https://youtu.be/w-hmuUAmFHQ) (Derek Jarman, 1993)
+Films: [Color Motifs in _Black Narcissus_](https://www.criterionchannel.com/color-motifs-in-black-narcissus) (Kristin Thompson, 2018)
 
 W, Nov. 11: NO CLASS: Veterans' Day
 
 ### Week 12
 
-**Found Footage**
+**Blue Movies**
 
 M, Nov. 16
 
-- Peter Wollen, "[BLUE](https://newleftreview.org/issues/ii6/articles/peter-wollen-blue.pdf)" (_New Left Review_, 6 (November-December 2000)
+- Peter Wollen, “[BLUE](https://newleftreview.org/issues/ii6/articles/peter-wollen-blue.pdf)” (_New Left Review_, 6 (November-December 2000)
 - [Yves Klein](https://en.wikipedia.org/wiki/Yves_Klein) (Wikipedia)
+
+Films: _Three Colors: Blue_ (Krzystof Kieslowski, 1992); [_Blue_](https://youtu.be/w-hmuUAmFHQ) (Derek Jarman, 1993)
 
 W, Nov. 18
 
@@ -236,23 +238,29 @@ F, Nov. 20: WP/WF deadline
 
 ### Week 13
 
-**The Definition of Film**
+**Found Footage**
 
 M, Nov. 23
 
-- Xan Brooks, "[‘I think of those I left behind in prison’: Iran’s Jafar Panahi on life as a banned film-maker](https://www.theguardian.com/film/2025/may/20/prison-iran-film-maker-jafar-panahi-hunger-strike-banned)" (_The Guardian_, May 20, 2025)
-- "[Iranian film-maker Jafar Panahi given new prison sentence](https://www.theguardian.com/film/2026/oct/28/iran-film-maker-jafar-panahi-new-prison-sentence-assets-seized)" (_The Guardian_, Oct. 28, 2026)
+- [_Rose Hobart_](https://www.filmpreservation.org/preserved-films/screening-room/rose-hobart-1936) (Joseph Cornell, 1936)
+- "[Joseph Cornell's _Rose Hobart_: A Collage Film at 80](https://www.moma.org/calendar/film/3617)" (MOMA, 30 Nov-4 Dec 2016)
 
 W, Nov. 25: No class, Thanksgiving Break
 
-### Week 14 
+### Week 14
 
-M, Nov. 30: 
+**Chaos Cinema**
 
-Topic TBA
+M, Nov. 30:
 
-W, Dec. 2: 
+- Matthias Stork, “[Chaos Cinema: The decline and fall of action filmmaking](https://pressplayredux.com/2011/08/22/video-essay-chaos-cinema-the-decline-and-fall-of-action-filmmaking/) (_Press Play Video Blog_, 22 August 2011)
+- Matthias Stork, "[Chaos Cinema, Part 3: Matthias Stork addresses his critics](https://pressplayredux.com/2011/12/09/video-essay-chaos-cinema-part-3-matthias-stork-addresses-his-critics/)" (_Press Play Video Blog_, 9 December 2011)
+- David Bordwell, "[Intensified Continuity: Visual Style in Contemporary American Film](pdf/bordwell-intensified-continuity.pdf)" (_Film Quarterly_, Spring 2002, Vol. 55, No. 3 (Spring 2002), pp. 16-28)
+- Kristin Thompson, "[The Concept of Cinematic Excess](pdf/thompson-cinematic-excess.pdf)" (_Ciné-Tracts_, 1:2, Summer 1977: 54-64. 
 
+Films: _Zabriskie Point_ (Michelangelo Antonioni, 1970; _Le Casse_ [_The Burglars_] (Henri Verneuil, 1973)
+
+W, Dec. 2:
 ### Week 15
 
 M, Dec. 7: Alt-Soundtrack Projects
